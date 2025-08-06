@@ -1,0 +1,6 @@
+# n8n data you WANT to keep under version control:
+!.n8n/
+
+# But ignore temp/cache files inside it
+.n8n/*.sqlite-journal
+.n8n/logs/
