@@ -1,0 +1,2 @@
+{"__type":"$$EventMessageAudit","id":"8ec089d6-2eb8-43c5-af83-b985b699b522","ts":"2025-08-08T08:37:40.099+02:00","eventName":"n8n.audit.user.login.success","message":"n8n.audit.user.login.success","payload":{"userId":"0dd8c836-bb3d-4b23-97ed-d4ef9423d184","_email":"it@lemco.co.za","_firstName":"Ian@IT1","_lastName":"Lemco","globalRole":"global:owner","authenticationMethod":"email"}}
+{"__type":"$$EventMessageConfirm","confirm":"8ec089d6-2eb8-43c5-af83-b985b699b522","ts":"2025-08-08T08:37:40.100+02:00","source":{"id":"0","name":"eventBus"}}
